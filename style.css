@@ -1,0 +1,15 @@
+#main-title {
+  color: aqua;
+  background-color: hsl(210, 100%, 50%);
+}
+#color-box {
+  color: dodgerblue;
+  background-color: yellowgreen;
+}
+.intro-paragraph {
+  /* color: rgb(255, 99, 71); */ /* Option 'c' in the assignment read me */
+  color: #8a2be2;
+}
+div + p {
+  background-color: rgba(0, 128, 0, 0.3);
+}
